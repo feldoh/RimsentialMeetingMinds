@@ -10,6 +10,13 @@
     <OutputPath>../../../Assemblies/</OutputPath>
     <RootNamespace>RimsentialMeetingMinds</RootNamespace>
     <AssemblyName>RimsentialMeetingMinds</AssemblyName>
+
+    <RimworldPath Condition=" '$(RIMWORLD_PATH)' == '' ">../../../../../</RimworldPath>
+    <RimworldPath Condition=" '$(RIMWORLD_PATH)' != '' ">$(RIMWORLD_PATH)</RimworldPath>
+
+    <ModPath Condition=" '$(STEAM_MODS_PATH)' == '' AND Exists('$(RimworldPath)/../../workshop/content/294100')">$(RimworldPath)/../../workshop/content/294100</ModPath>
+    <ModPath Condition=" '$(STEAM_MODS_PATH)' == '' AND !Exists('$(RimworldPath)/../../workshop/content/294100')">$(RimworldPath)/Mods</ModPath>
+    <ModPath Condition=" '$(STEAM_MODS_PATH)' != '' ">$(STEAM_MODS_PATH)/294100</ModPath>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
     <DebugSymbols>true</DebugSymbols>
@@ -41,7 +48,7 @@
         <Private>False</Private>
     </Reference>
     <Reference Include="Hospitality">
-        <HintPath>C:/Users/dexte/OneDrive/Desktop/Modding/SteamCMD/steamapps/workshop/content/294100/753498552/1.4/Assemblies/Hospitality.dll</HintPath>
+        <HintPath>$(ModPath)/753498552/1.4/Assemblies/Hospitality.dll</HintPath>
         <Private>False</Private>
     </Reference>
   </ItemGroup>
