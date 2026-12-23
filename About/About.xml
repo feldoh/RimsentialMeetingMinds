@@ -4,6 +4,7 @@
 	<author>Orpheusly</author>
 	<supportedVersions>
 		<li>1.4</li>
+		<li>1.7</li>
 	</supportedVersions>
 	<packageId>Orpheusly.RimsentialMeetingMinds</packageId>
 	<description>A mod to add diplomatic visits in Rimworld. Invite over a fellow leader for a meeting of the minds and to boost (or destroy) relations.</description>
@@ -22,3 +23,5 @@
 		</li>
 	</modDependencies>
 </ModMetaData>
+
+
