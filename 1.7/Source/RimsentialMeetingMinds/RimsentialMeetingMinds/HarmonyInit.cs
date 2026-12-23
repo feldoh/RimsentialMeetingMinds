@@ -8,7 +8,7 @@ namespace RimsentialMeetingMinds
     {
         static HarmonyInit()
         {
-            new Harmony("RimsentialMeetingMinds.Mod").PatchAll();
+            new Harmony("RimsentialMeetingMinds.Mod").PatchAll(typeof(HarmonyInit).Assembly);
         }
     }
 }

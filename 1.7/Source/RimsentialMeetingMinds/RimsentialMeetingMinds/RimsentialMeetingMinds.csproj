@@ -47,8 +47,16 @@
         <HintPath>../../../../../Waylith.dll</HintPath>
         <Private>False</Private>
     </Reference>
+  </ItemGroup>
+  <ItemGroup Condition="Exists('$(ModPath)/753498552/1.7/Assemblies/Hospitality.dll')">
     <Reference Include="Hospitality">
-        <HintPath>$(ModPath)/753498552/1.4/Assemblies/Hospitality.dll</HintPath>
+        <HintPath>$(ModPath)/753498552/1.7/Assemblies/Hospitality.dll</HintPath>
+        <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup Condition="!Exists('$(ModPath)/753498552/1.7/Assemblies/Hospitality.dll') AND Exists('$(ModPath)/753498552/1.6/Assemblies/Hospitality.dll')">
+    <Reference Include="Hospitality">
+        <HintPath>$(ModPath)/753498552/1.6/Assemblies/Hospitality.dll</HintPath>
         <Private>False</Private>
     </Reference>
   </ItemGroup>
